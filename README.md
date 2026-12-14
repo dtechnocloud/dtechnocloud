@@ -1,240 +1,188 @@
-# 👋 Hi, I'm Dhruv Tailor
+<h1 align="center">
+  Hi 👋, I'm Dhruv Tailor
+</h1>
 
-## 🚀 AWS DevOps Engineer | Cloud Infrastructure Enthusiast | IT Support Engineer
+<h3 align="center">
+🚀 AWS DevOps Engineer | Linux Administrator | Cloud Enthusiast
+</h3>
 
-💻 Passionate about Cloud Computing, DevOps, Linux Administration, and Infrastructure Automation.
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=24&center=true&vCenter=true&width=900&duration=3000&pause=1000&color=00C4FF&lines=AWS+Cloud+Engineer;DevOps+Engineer;Linux+Administrator;Terraform+%7C+Ansible+%7C+Jenkins;Docker+%7C+GitHub+%7C+CI%2FCD;Always+Learning+New+Technologies" />
+</p>
 
----
-
-## 👨‍💻 About Me
-
-🔭 Currently building **AWS & DevOps Projects**
-
-🌱 Learning **Advanced AWS, Kubernetes, Terraform, and CI/CD Automation**
-
-👯 Open to collaborating on **Cloud Infrastructure and DevOps Projects**
-
-💡 Interested in **Automation, Monitoring, Infrastructure as Code (IaC), and Cloud Security**
-
-💬 Ask me about **AWS, Linux, DevOps, Networking, Terraform, Docker, Jenkins, and GitHub**
-
-📍 Pune, Maharashtra, India
-
-📫 Email: **tailordhruv98@gmail.com**
-
-💼 Open to **AWS Cloud Engineer, DevOps Engineer, Linux Administrator, and IT Infrastructure Roles**
-
-⚡ Fun Fact: **Started my career in IT Support and evolved into Cloud & DevOps Engineering through hands-on projects and continuous learning.**
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dtechnocloud&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+</p>
 
 ---
 
-## ☁️ Cloud & DevOps Tech Stack
+## 🌟 About Me
 
-### AWS Services
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge)
-![IAM](https://img.shields.io/badge/IAM-FF9900?style=for-the-badge)
-![VPC](https://img.shields.io/badge/VPC-232F3E?style=for-the-badge)
-![CloudWatch](https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge)
+<img align="right" alt="DevOps" width="350" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGQ0dXJhZHJvZDA0eWR6NHNjaDVzbWRjMHJpYnh4b3U5NHBxZWd6dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l378c04F2fjeZ7vH2/giphy.gif"/>
 
-### Infrastructure & Automation
-![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
-### Containers & Version Control
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### Linux & Networking
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![CentOS](https://img.shields.io/badge/CentOS-262577?style=for-the-badge)
-![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge)
+- ☁️ AWS & DevOps Engineer
+- 🐧 Linux System Administration Enthusiast
+- 🔭 Working on Cloud Infrastructure Projects
+- 🌱 Learning Kubernetes & Advanced CI/CD
+- 🛠️ Building Infrastructure as Code using Terraform
+- ⚙️ Automating Operations using Ansible
+- 🐳 Containerization with Docker
+- 📊 Monitoring with Prometheus & Grafana
+- 💼 Open to DevOps / Cloud Engineer Opportunities
+- 📍 Pune, Maharashtra, India
 
 ---
 
-## 🛠 Core Skills
+## 🚀 Tech Stack
 
-| Cloud | DevOps | Monitoring | Networking |
-|---------|---------|---------|---------|
-| AWS EC2 | Jenkins | Prometheus | TCP/IP |
-| IAM | Docker | Grafana | DNS |
-| VPC | Terraform | CloudWatch | SSH |
-| Lambda | Ansible | SonarQube | Subnetting |
+### ☁️ Cloud
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws" />
+</p>
+
+### ⚙️ DevOps & Automation
+
+<p>
+<img src="https://skillicons.dev/icons?i=terraform,ansible,jenkins,docker,kubernetes" />
+</p>
+
+### 🐧 Operating Systems
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash" />
+</p>
+
+### 🔧 Version Control
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github" />
+</p>
+
+### 🌐 Networking
+
+```text
+TCP/IP • DNS • SSH • VPC • IAM • Security Groups
+NLB • Subnetting • Network Troubleshooting
+```
+
+---
+
+## 🏆 Certifications & Training
+
+✅ Ethans Tech Cloud & DevOps Training
+
+✅ Cloud Computing Workshops
+
+✅ Database Fundamentals
+
+✅ Hands-On AWS Infrastructure Projects
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
-
-### 🔄 CI/CD Automation Pipeline
-
-Automated application deployment using modern DevOps tools.
-
-**Highlights**
-
-✅ Jenkins Pipeline Automation  
-✅ AWS EC2 Deployment  
-✅ Docker Integration  
-✅ GitHub Source Control  
-✅ SonarQube Code Analysis
-
-**Tech Stack**
-
-Jenkins • AWS EC2 • Docker • GitHub • SonarQube
-
-</td>
-
-<td width="50%">
-
 ### ☁️ Terraform AWS Infrastructure
 
-Infrastructure as Code project for AWS provisioning.
+- Infrastructure as Code (IaC)
+- AWS EC2 Provisioning
+- VPC & Networking
+- Security Groups
+- IAM Configuration
 
-**Highlights**
+🔗 Repository:
+https://github.com/dtechnocloud/terraform-aws-infrastructure
 
-✅ Automated AWS Resource Creation  
-✅ Reusable Infrastructure Templates  
-✅ Infrastructure Version Control  
-✅ Environment Standardization
-
-**Tech Stack**
-
-Terraform • AWS
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
+---
 
 ### ⚙️ Ansible Web Server Automation
 
-Automated server configuration and deployment tasks.
+- Automated Nginx Deployment
+- Server Configuration Management
+- Ansible Roles
+- Jinja Templates
+- Ansible Vault
 
-**Highlights**
-
-✅ Configuration Management  
-✅ Automated Deployment  
-✅ Repeatable Infrastructure Setup  
-✅ Reduced Manual Effort
-
-**Tech Stack**
-
-Ansible • Linux
-
-</td>
-
-<td width="50%">
-
-### 🐧 Linux Server Administration
-
-Hands-on server administration and maintenance tasks.
-
-**Highlights**
-
-✅ User Management  
-✅ System Monitoring  
-✅ Service Management  
-✅ Security & Access Control
-
-**Tech Stack**
-
-Linux • SSH • Networking
-
-</td>
-</tr>
-</table>
+🔗 Repository:
+https://github.com/dtechnocloud/Ansible-webserver-automation
 
 ---
 
-## 💼 Professional Experience
+### 📚 Ansible Playbook Collection
 
-### IT Support Engineer
-**Sandesh Private Ltd.**
+- Loops
+- Variables
+- Conditions
+- Roles
+- Templates
+- Vault
 
-✅ Server Monitoring & Health Checks  
-✅ System Administration  
-✅ User Access Management  
-✅ Network Connectivity Support  
-✅ Infrastructure Maintenance
-
-### Desktop Support Engineer – L1
-**Larsen & Toubro Ltd.**
-
-✅ Active Directory Administration  
-✅ Outlook & VPN Troubleshooting  
-✅ Hardware Support Coordination  
-✅ Incident & Ticket Management
+🔗 Repository:
+https://github.com/dtechnocloud/Ansible-Playbook
 
 ---
 
-## 🎓 Education
+## 📊 GitHub Statistics
 
-**MSc IT (IMS & Cloud Technology)**  
-Gujarat University (2025)
-
-**BSc IT**  
-Veer Narmad South Gujarat University (2023)
-
----
-
-## 📜 Training & Certifications
-
-🏆 Cloud & DevOps Training – Ethans Tech
-
-🏆 Cloud Computing Workshops
-
-🏆 Database Fundamentals
-
-🏆 Hands-on AWS & DevOps Projects
+<p align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=dtechnocloud&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dtechnocloud&layout=compact&theme=tokyonight"/>
+</p>
 
 ---
 
-## 🌟 Key Strengths
+## 🔥 GitHub Streak
 
-✅ Cloud Infrastructure
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=dtechnocloud&theme=tokyonight"/>
+</p>
 
-✅ AWS Services
+---
 
-✅ Linux Administration
+## 📈 Contribution Graph
 
-✅ Infrastructure as Code
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dtechnocloud&theme=tokyo-night"/>
+</p>
 
-✅ DevOps Automation
+---
 
-✅ CI/CD Pipelines
+## 💻 DevOps Tools
 
-✅ Monitoring & Troubleshooting
-
-✅ IT Infrastructure Support
+<p align="center">
+<img src="https://skillicons.dev/icons?i=aws,terraform,ansible,jenkins,docker,kubernetes,linux,bash,git,github" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/dhruvtailor)
+<p align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-dtechnocloud-black?style=for-the-badge&logo=github)](https://github.com/dtechnocloud)
+<a href="mailto:tailordhruv98@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-📧 tailordhruv98@gmail.com
+<a href="https://linkedin.com/in/dhruvtailor">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-📍 Pune, Maharashtra, India
+<a href="https://github.com/dtechnocloud">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</p>
 
 ---
 
-## 📈 GitHub Stats
+## ⚡ Fun Fact
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=dtechnocloud&show_icons=true&theme=tokyonight)
+```yaml
+while(alive):
+    learn()
+    automate()
+    deploy()
+    repeat()
+```
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dtechnocloud&layout=compact&theme=tokyonight)
-
----
-
-### ⭐ "Automating Infrastructure, Simplifying Operations, and Building Scalable Cloud Solutions."
+### 🚀 "Automating Infrastructure. Simplifying Operations. Building the Cloud."
