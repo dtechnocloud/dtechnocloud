@@ -139,14 +139,6 @@ https://github.com/dtechnocloud/Ansible-Playbook
 
 ---
 
-## 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dtechnocloud&theme=tokyo-night"/>
-</p>
-
----
-
 ## 💻 DevOps Tools
 
 <p align="center">
